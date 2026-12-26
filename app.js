@@ -68,12 +68,12 @@
     clearError();
 
     // 計算式（ベーシックプランの公開単価ベースの概算）
-    // 基本料金 ＝ 2,530円 × 契約電力(kW) × 0.85（力率100%前提）
-    // 電力量料金 ＝ 17.43円 × 月間使用量(kWh)
+    // 基本料金 ＝ 2,651.50円 × 契約電力(kW) × 0.85（力率100%前提）
+    // 電力量料金 ＝ 17.47円 × 月間使用量(kWh)
     // 再エネ賦課金 ＝ 4.18円 × 月間使用量(kWh)
     // 月額目安 ＝ 上記3つの合計
-    var basicCharge = 2530 * contractKw * 0.85;
-    var energyCharge = 17.43 * monthlyKwh;
+    var basicCharge = 2651.5 * contractKw * 0.85;
+    var energyCharge = 17.47 * monthlyKwh;
     var renewableCharge = 4.18 * monthlyKwh;
     var totalCharge = basicCharge + energyCharge + renewableCharge;
 
